@@ -13,7 +13,13 @@
         <MicaBackdrop />
     </Window.SystemBackdrop>
 
-    <Grid>
+    <StackPanel Padding="20" Spacing="10">
 
-    </Grid>
+        <TextBlock
+            Text="Barroc Intense"
+            FontSize="28"
+            FontWeight="Bold" />
+
+    </StackPanel>
+
 </Window>
