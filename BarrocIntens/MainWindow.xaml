@@ -16,7 +16,7 @@
     <StackPanel Padding="20" Spacing="10">
 
         <TextBlock
-            Text="Barroc Intense"
+            Text="Barroc Intens"
             FontSize="28"
             FontWeight="Bold" />
 
